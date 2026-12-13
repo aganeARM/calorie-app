@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Счётчик калорий</string>
+
+    <!-- common -->
+    <string name="back">Назад</string>
+    <string name="back_desc">Назад</string>
+    <string name="info_desc">Об авторе</string>
+    <string name="help_desc">Как пользоваться</string>
+    <string name="add_desc">Добавить</string>
+    <string name="kcal_short">%1$d ккал</string>
+    <string name="plus_symbol">＋</string>
+    <string name="grams_default">100</string>
+
+    <!-- onboarding -->
+    <string name="onboarding_title">Твоя цель</string>
+    <string name="onboarding_subtitle">Настроим дневную норму</string>
+    <string name="onboarding_edit_title">Изменить параметры</string>
+    <string name="goal_lose">Похудение</string>
+    <string name="goal_keep">Поддержание</string>
+    <string name="onboarding_start">Начать</string>
+    <string name="onboarding_save">Сохранить</string>
+    <string name="onboarding_error">Введи вес от 30 до 250 кг</string>
+
+    <!-- main -->
+    <string name="today">Сегодня</string>
+    <string name="total_format">%1$d / %2$d ккал</string>
+    <string name="remaining_format">Осталось %1$d ккал</string>
+    <string name="over_format">Лимит превышен на %1$d ккал</string>
+    <string name="macros_format">Б: %1$s г · Ж: %2$s г · У: %3$s г</string>
+    <string name="meals_title">Приёмы пищи</string>
+    <string name="snacks_title">Популярные перекусы</string>
+    <string name="meal_breakfast">Завтрак</string>
+    <string name="meal_lunch">Обед</string>
+    <string name="meal_dinner">Ужин</string>
+    <string name="meal_sum_format">%1$s · %2$d ккал</string>
+    <string name="nav_main">Главная</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="reset_day">Сбросить день</string>
+    <string name="reset_title">Сбросить день?</string>
+    <string name="reset_message">Все записи за сегодня будут удалены. Отменить это действие нельзя.</string>
+    <string name="reset_confirm">Сбросить</string>
+    <string name="cancel">Отмена</string>
+
+    <!-- search -->
+    <string name="search_hint">Поиск продукта</string>
+    <string name="search_results">Результаты</string>
+    <string name="search_empty">Ничего не найдено</string>
+    <string name="search_not_found">Нет в списке?</string>
+    <string name="search_custom">+ Свой продукт</string>
+
+    <!-- portion -->
+    <string name="portion_weight">Вес порции</string>
+    <string name="portion_total">Итого</string>
+    <string name="portion_add_format">Добавить в %1$s</string>
+    <string name="portion_error">Введи вес от 1 до 3000 г</string>
+    <string name="product_per100_format">%1$d ккал · 100 г</string>
+
+    <!-- profile -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_stats">Мои показатели</string>
+    <string name="profile_today">Сегодня</string>
+    <string name="profile_norm">Норма</string>
+    <string name="profile_remaining">Осталось до нормы</string>
+    <string name="profile_water">Вода</string>
+    <string name="profile_water_format">%1$s л</string>
+    <string name="profile_edit">Изменить параметры</string>
+
+    <!-- help -->
+    <string name="help_title">Как пользоваться</string>
+    <string name="help_step_1">1. Выбери цель и вес — посчитается норма.</string>
+    <string name="help_step_2">2. Жми «+» у приёма пищи, чтобы найти продукт.</string>
+    <string name="help_step_3">3. Укажи вес порции — КБЖУ пересчитается.</string>
+    <string name="help_step_4">4. Следи за остатком и перекусами.</string>
+    <string name="help_ok">Всё понятно</string>
+
+    <!-- custom product -->
+    <string name="custom_title">Свой продукт</string>
+    <string name="custom_per100">Данные на 100 г</string>
+    <string name="custom_name">Название</string>
+    <string name="custom_kcal">Калории</string>
+    <string name="custom_protein">Белки</string>
+    <string name="custom_fat">Жиры</string>
+    <string name="custom_carbs">Углеводы</string>
+    <string name="custom_save">Сохранить и выбрать</string>
+    <string name="custom_error">Заполни название и калории</string>
+
+    <!-- author -->
+    <string name="author_title">Об авторе</string>
+    <string name="author_photo_desc">Фотография автора</string>
+    <string name="author_text">Индивидуальный проект на тему «Счётчик калорий» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент Мкртчян Э.М. группы 404-ИС-23. Руководитель проекта Кусков Ф.В.</string>
+    <!-- onboarding: new fields -->
+    <string name="field_name">Как тебя зовут?</string>
+    <string name="field_age">Возраст</string>
+    <string name="field_height">Рост, см</string>
+    <string name="label_sex">Пол</string>
+    <string name="sex_male">Мужской</string>
+    <string name="sex_female">Женский</string>
+    <string name="label_goal">Цель</string>
+    <string name="goal_gain_short">Набор массы</string>
+    <string name="norm_label">Твоя норма</string>
+    <string name="norm_unit">ккал в день</string>
+    <string name="norm_placeholder">—</string>
+    <string name="error_name">Введи имя</string>
+    <string name="error_age">Возраст от 10 до 100</string>
+    <string name="error_height">Рост от 100 до 250</string>
+    <string name="weight_current_short">Вес, кг</string>
+    <string name="weight_target_short">Цель, кг</string>
+    <string name="profile_goal_format">Цель: %1$s</string>
+    <string name="profile_weights_format">%1$d кг → %2$d кг</string>
+</resources>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.HelpActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="@dimen/pad"
+        android:paddingTop="@dimen/pad_s"
+        android:paddingEnd="@dimen/pad">
+
+        <ImageButton
+            android:id="@+id/btn_back"
+            style="@style/Widget.BackButton"
+            android:src="@drawable/ic_back"
+            android:contentDescription="@string/back_desc" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:text="@string/help_title"
+            android:textAppearance="@style/Text.Title" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/pad">
+
+            <TextView style="@style/Text.Subtitle" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:paddingBottom="10dp"
+                android:text="@string/help_step_1" android:textSize="12sp" />
+            <TextView style="@style/Text.Subtitle" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:paddingBottom="10dp"
+                android:text="@string/help_step_2" android:textSize="12sp" />
+            <TextView style="@style/Text.Subtitle" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:paddingBottom="10dp"
+                android:text="@string/help_step_3" android:textSize="12sp" />
+            <TextView style="@style/Text.Subtitle" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:paddingBottom="10dp"
+                android:text="@string/help_step_4" android:textSize="12sp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btn_ok"
+        style="@style/Widget.PrimaryButton"
+        android:layout_margin="@dimen/pad"
+        android:text="@string/help_ok" />
+
+</LinearLayout>

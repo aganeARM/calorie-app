@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="pad">16dp</dimen>
+    <dimen name="pad_s">8dp</dimen>
+    <dimen name="pad_xs">4dp</dimen>
+    <dimen name="radius_card">12dp</dimen>
+    <dimen name="icon_btn">36dp</dimen>
+    <dimen name="plus_btn">30dp</dimen>
+</resources>

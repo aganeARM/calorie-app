@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#1976D2</color>
+    <color name="accent_dark">#1565C0</color>
+    <color name="accent_soft">#E3F0FB</color>
+    <color name="accent_on">#FFFFFF</color>
+    <color name="bg">#FAFAFA</color>
+    <color name="card">#FFFFFF</color>
+    <color name="border">#E0E0E0</color>
+    <color name="divider">#ECEFF1</color>
+    <color name="text">#1C1C1C</color>
+    <color name="text_muted">#757575</color>
+    <color name="danger">#D32F2F</color>
+    <color name="danger_soft">#FDECEA</color>
+    <color name="status_bar">#1565C0</color>
+    <color name="hero_sub">#CCFFFFFF</color>
+    <color name="hero_sub_strong">#E6FFFFFF</color>
+</resources>
