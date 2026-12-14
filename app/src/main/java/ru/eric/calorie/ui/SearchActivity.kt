@@ -8,6 +8,7 @@ import android.util.TypedValue
 import android.view.Gravity
 import android.widget.LinearLayout
 import android.widget.TextView
+import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.isVisible
 import ru.eric.calorie.R
@@ -97,12 +98,30 @@ class SearchActivity : AppCompatActivity() {
 
         row.addView(texts)
         row.addView(TextView(this).apply {
+            text = getString(R.string.minus_symbol)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f)
+            setTextColor(getColor(R.color.danger))
+            setPadding(dp(8), 0, dp(8), 0)
+            isClickable = true
+            setOnClickListener { removeLast(product) }
+        })
+        row.addView(TextView(this).apply {
             text = getString(R.string.plus_symbol)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f)
             setTextColor(getColor(R.color.accent_dark))
             setPadding(dp(8), 0, 0, 0)
         })
         return row
+    }
+
+    private fun removeLast(product: Product) {
+        val removed = CalorieStore.removeLastEntry(product.name, meal)
+        val message = if (removed) {
+            getString(R.string.removed_format, product.name)
+        } else {
+            getString(R.string.nothing_to_remove)
+        }
+        Toast.makeText(this, message, Toast.LENGTH_SHORT).show()
     }
 
     private fun openPortion(product: Product) {

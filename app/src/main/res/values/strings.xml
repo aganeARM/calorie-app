@@ -10,6 +10,9 @@
     <string name="add_desc">Добавить</string>
     <string name="kcal_short">%1$d ккал</string>
     <string name="plus_symbol">＋</string>
+    <string name="minus_symbol">－</string>
+    <string name="removed_format">Убрано: %1$s</string>
+    <string name="nothing_to_remove">Это блюдо сегодня не добавлено</string>
     <string name="grams_default">100</string>
 
     <!-- onboarding -->

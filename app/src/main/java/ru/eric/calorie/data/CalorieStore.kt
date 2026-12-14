@@ -86,6 +86,20 @@ object CalorieStore {
         prefs.edit { putString(KEY_ENTRIES, if (raw.isEmpty()) line else "$raw\n$line") }
     }
 
+    /** Removes the last logged portion of [name] for [meal] today. Returns false when there is nothing to remove. */
+    fun removeLastEntry(name: String, meal: Meal, date: String = today()): Boolean {
+        val lines = prefs.getString(KEY_ENTRIES, "").orEmpty().lines().filter { it.isNotBlank() }
+        val target = name.replace(";", ",")
+        val index = lines.indexOfLast { line ->
+            val f = line.split(";")
+            f.size == 9 && f[0] == date && f[1] == meal.key && f[2] == target
+        }
+        if (index < 0) return false
+        val keep = lines.toMutableList().apply { removeAt(index) }
+        prefs.edit { putString(KEY_ENTRIES, keep.joinToString("\n")) }
+        return true
+    }
+
     fun clearToday() {
         val keep = rawEntries().filter { it.date != today() }
         prefs.edit { putString(KEY_ENTRIES, keep.joinToString("\n") { line(it) }) }
